@@ -1,4 +1,5 @@
 @note
+- Edit Time: 2026-11-27 Updated kernel version
 - Edit Time: 2026-11-17 Updated kernel version
 - Edit Time: 2026-11-13 Updated tool version
 - Edit Time: 2026-11-10 Updated kernel version
@@ -78,7 +79,7 @@ Mdivideは、「行頭の@タグ」という厳格なルールを設けること
 ## 環境
 @end
 @common
-- cargo 1.100.0 on Fedora 45 (7.3.4-300)
+- cargo 1.100.0 on Fedora 45 (7.3.6-300)
 
 @end
 #-----------------------------------------------------------------------
@@ -245,7 +246,7 @@ $ cargo install --git https://github.com/mkatase/mdivide.git
 ## Usage
 
 1. [Single In, Single Out](#usage1)
-2. [Mutiple In, Mutiple Out](#usage2)
+2. [Multiple In, Multiple Out](#usage2)
 3. [Single File Check](#usage3)
 4. [Filelist Check](#usage4)
 
