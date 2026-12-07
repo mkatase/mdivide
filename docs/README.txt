@@ -1,4 +1,5 @@
 @note
+- Edit Time: 2026-12-07 Updated kernel version
 - Edit Time: 2026-12-06 Updated kernel version
 - Edit Time: 2026-11-28 Updated tool version
 - Edit Time: 2026-11-27 Updated kernel version
@@ -81,7 +82,7 @@ Mdivideは、「行頭の@タグ」という厳格なルールを設けること
 ## 環境
 @end
 @common
-- cargo 1.100.1 on Fedora 45 (7.3.7-300)
+- cargo 1.100.1 on Fedora 45 (7.3.8-300)
 
 @end
 #-----------------------------------------------------------------------

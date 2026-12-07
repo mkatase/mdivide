@@ -11,7 +11,7 @@ A line-based multi-language divider for Markdown using @tag syntax by Rust.
 Mdivide ensures the integrity of multi-language documents by strictly enforcing "line-beginning @tag" rules. It is designed for developers who manage multiple translations within a single source file and require reliable extraction.
 
 ## Environment
-- cargo 1.100.1 on Fedora 45 (7.3.7-300)
+- cargo 1.100.1 on Fedora 45 (7.3.8-300)
 
 ## Build and Install
 
